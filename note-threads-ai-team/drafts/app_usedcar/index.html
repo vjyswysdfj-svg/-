@@ -141,7 +141,7 @@ footer{font-size:.8rem;color:var(--muted)}
   <section class="ask" id="ask">
     <h2>💬 お店で聞くこと</h2>
     <p>お店で、そのまま読んで使えます。上の「ハイブリッド車」「ローンで買う」に合わせて、出てくる質問が変わります。</p>
-    <div class="note"><b>🤫 元営業から、ちょっとだけ本音。</b>ここにある質問の中には、営業の人が聞かれると、少しドキッとするものもあります。でも、聞いていけないことはひとつもありません。ていねいに答えてくれるお店なら、安心して買えるお店だと思います。やさしい言い方で、気軽に聞いてみてください。</div>
+    <div class="note"><b>🤫 元営業から、ちょっとだけ本音。</b>🤫が付いた質問は、営業の人が聞かれると、少しドキッとするものです。でも、聞いていけないことはひとつもありません。ていねいに答えてくれるお店なら、安心して買えるお店だと思います。やさしい言い方で、気軽に聞いてみてください。</div>
     <div id="asklist"></div>
   </section>
 
@@ -202,7 +202,8 @@ const ASK=[{g:"書類・お店に聞くこと",q:[["修復歴はありますか"
 {g:"車の中",q:[["この車は、水につかったことはありますか","シートベルトの変色や、泥のにおいが気になるとき"],["ナビを外すための専用のボルトはありますか","あとでナビを替えたいとき"]]},
 {g:"下回り",q:[["前はどんな使われ方をしていた車ですか","走行距離だけで決めたくないとき"]]},
 {g:"消耗品",q:[["ウォッシャー液を出してもいいですか","ワイパーを確かめる前に"],["整備記録簿を見せてもらえますか","ブレーキパッドの交換の時期を見るとき"],["納車のときにオイルを交換してもらえますか","交換が半年より前のとき"],["ブレーキパッドはあとどれくらい残っていますか","交換の時期が気になるとき"]]}];
-function renderAsk(){const box=document.getElementById("asklist");box.innerHTML="";ASK.forEach(g=>{const qs=g.q.filter(q=>visible(q[2]||{}));if(!qs.length)return;const h=document.createElement("h3");h.textContent=g.g;box.appendChild(h);const ul=document.createElement("ul");qs.forEach(([q,w])=>{const li=document.createElement("li");const b=document.createElement("b");b.textContent="🗣️ 「"+q+"」";const sp=document.createElement("span");sp.textContent=w;li.append(b,sp);ul.appendChild(li);});box.appendChild(ul);});}
+const DOKI=new Set([2,4,5,6,7,8,9,10,20]);ASK.reduce((n,g)=>{g.q.forEach(q=>{n++;if(DOKI.has(n))q.doki=true;});return n;},0);
+function renderAsk(){const box=document.getElementById("asklist");box.innerHTML="";ASK.forEach(g=>{const qs=g.q.filter(q=>visible(q[2]||{}));if(!qs.length)return;const h=document.createElement("h3");h.textContent=g.g;box.appendChild(h);const ul=document.createElement("ul");qs.forEach(x=>{const [q,w]=x;const li=document.createElement("li");const b=document.createElement("b");b.textContent="🗣️ 「"+q+"」"+(x.doki?" 🤫":"");const sp=document.createElement("span");sp.textContent=w;li.append(b,sp);ul.appendChild(li);});box.appendChild(ul);});}
 list.addEventListener("click",e=>{const t=e.target.closest(".term");if(!t)return;const body=t.closest(".body");let box=body.querySelector(".defbox");const w=t.dataset.w;if(box&&box.dataset.w===w){box.remove();return;}if(!box){box=document.createElement("div");box.className="defbox";body.appendChild(box);}box.dataset.w=w;box.innerHTML="";const b=document.createElement("b");b.textContent=w;box.append(b,"："+GMAP[w]);});
 function renderSum(){const box=document.getElementById("sum");box.innerHTML="";const tb=document.createElement("table");const cols=GROUPS.map(g=>g.ids.map(i=>BYID[i]).filter(visible));const tr0=document.createElement("tr");GROUPS.forEach(g=>{const th=document.createElement("th");th.textContent=g.sec.replace(/（.*/,"").replace(/^\S+ /,"");tr0.appendChild(th);});tb.appendChild(tr0);const n=Math.max(...cols.map(c=>c.length));for(let r=0;r<n;r++){const tr=document.createElement("tr");cols.forEach(c=>{const td=document.createElement("td");const it=c[r];if(it){td.textContent=(st.checked[it.id]?"✓ ":"□ ")+(it.e?it.e+" ":"")+it.t;if(st.checked[it.id])td.className="ok";}tr.appendChild(td);});tb.appendChild(tr);}box.appendChild(tb);}
 function render(){
