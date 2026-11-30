@@ -133,3 +133,4 @@
 - 確信度：中（画面の手順は当日に確認）
 - 2026-11-30 12:4x：公開完了（本人がスマホで開けたことを確認）。アカウント sorrel-garage、リポジトリ usedcar-check（Public）、GitHub Pages（main / root）。https://sorrel-garage.github.io/usedcar-check/ 。登録時に一度「Too many requests」で止まり、約15分後にモバイル回線で再登録して通った
 - 2026-11-30 13:2x：Googleアナリティクス（アカウント／プロパティ「中古車チェックリスト」、日本時間・日本円、ウェブストリーム）を作成。Googleタグ GTM-5VR8XQ8Q を public/index.html の head に入れ、フッターにGA利用の告知（規約7条）を追加。本人がGitHubに置き直す必要あり
+- 2026-11-30 13:4x：計測コードを、GTMコンテナ（GTM-5VR8XQ8Q）ではなく、GA4の測定ID（G-EC6JMJ5W88）を直接使う標準のgtag.jsの形に変更（GTM側にGA4タグの設定がないと数えられないおそれがあるため）。Driveのindex.htmlも差し替え

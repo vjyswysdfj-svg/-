@@ -15,11 +15,12 @@ head=f'''<!doctype html>
 <meta property="og:url" content="{URL}">
 <meta property="og:image" content="{URL}ogp.png">
 <meta name="twitter:card" content="summary_large_image">
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5VR8XQ8Q"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EC6JMJ5W88"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){{dataLayer.push(arguments);}}
   gtag('js', new Date());
+  gtag('config', 'G-EC6JMJ5W88');
 </script>
 '''
 GA_OLD='作った人の記録（note）：'
