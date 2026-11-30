@@ -15,6 +15,16 @@ head=f'''<!doctype html>
 <meta property="og:url" content="{URL}">
 <meta property="og:image" content="{URL}ogp.png">
 <meta name="twitter:card" content="summary_large_image">
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5VR8XQ8Q"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){{dataLayer.push(arguments);}}
+  gtag('js', new Date());
+</script>
 '''
+GA_OLD='作った人の記録（note）：'
+GA_NEW='このページでは、何人が開いたか・どこから来たかを知るために、Googleアナリティクス（Cookieを使います）を使っています。名前やメールアドレスは集めていません。（<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Googleによるデータの使い方</a>）<br>作った人の記録（note）：'
+assert s.count(GA_OLD)==1
+s=s.replace(GA_OLD,GA_NEW)
 open('public/index.html','w',encoding='utf-8').write(head+s)
 print('ok')
