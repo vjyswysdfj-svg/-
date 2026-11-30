@@ -100,3 +100,4 @@
 | 2026-11-26 | drafts/notes/review_2weeks.md、topic_stock.md | 振り返り第1回：週1本を車×AIに（打ち手1）、書く前に本人の言葉・公開前にスマホ通読（本人決定） | 本人の判断 | ― |
 | 2026-11-27 | drafts/ | No.11「開かれない記事のタイトルを変えたら、どうなったか」を公開（新しい書き方の流れ1本目、図2枚、読者への質問つき）。URL https://note.com/honest_sorrel248/n/n27833fd9e747 、マガジン追加済み、作業時間 約30分 | 本人 | ― |
 | 2026-11-29 | drafts/ | No.13「AIのタイトル案60個から、私が選んだ6つの共通点」を公開（6つのAIの比較、図2枚）。マガジン追加済み。作業時間 約40分。URL https://note.com/honest_sorrel248/n/n4632580c490b | 本人 | ― |
+| 2026-11-30 | drafts/app_usedcar/ | 中古車チェックリストをGitHub Pagesで公開（スマホで作業、予定の12/1より1日早い）。https://sorrel-garage.github.io/usedcar-check/ 。アクセス解析は12/2にパソコンで入れる | 本人 | ― |

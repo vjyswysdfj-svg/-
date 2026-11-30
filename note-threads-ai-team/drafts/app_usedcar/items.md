@@ -131,3 +131,4 @@
 - Googleアナリティクス（無料）を使う案。本人のGoogleアカウントで「プロパティ」を作り、測定ID（G-で始まる）をもらう→Claudeがindex.htmlに入れる→本人がGitHubに置き直す
 - Googleアナリティクスを使うときは、使っていることをページに書く（フッターに1行）
 - 確信度：中（画面の手順は当日に確認）
+- 2026-11-30 12:4x：公開完了（本人がスマホで開けたことを確認）。アカウント sorrel-garage、リポジトリ usedcar-check（Public）、GitHub Pages（main / root）。https://sorrel-garage.github.io/usedcar-check/ 。登録時に一度「Too many requests」で止まり、約15分後にモバイル回線で再登録して通った
