@@ -142,3 +142,8 @@
 - 作業用リポジトリの中身は GitHub 上に残るので消えない。止まるおそれがあるのは「Claudeの保存・読み込み」
 - 本人はCancel予定。12/2にパソコンで安全な方法を調べる（案：作業用アカウントを usedcar-check の共同作業者に加える）
 - それまでの置き直しは本人がスマホで行う（upload/main → Commit changes）
+- 2026-11-30 14:1x 試した結果：ClaudeのGitHubアプリを sorrel-garage/usedcar-check だけに入れる画面まで進んだ（Only select repositories）。次の「どのユーザーで認可するか」で、sorrel-garage の Continue は押さずに vjyswysdfj-svg の Sign in を選んだ
+  - vjyswysdfj-svg は「パスワードでのログインに対応していない」と表示。Googleでログイン→sorrel-garage に紐づいたメールだったので「Link account」は押さずに戻った。Appleでも sorrel-garage に行った気がする（本人）。Link account は押していない
+  - 結果：作業用アカウントのログイン方法は不明。Claude側の作業用リポジトリへの読み書きは引き続き正常（Claudeが確認）
+  - アプリのインストールが完了したかは未確認
+  - 12/2にパソコンで：①作業用アカウントの取り戻し方を調べる ②安全な方法（共同作業者など）を検討
