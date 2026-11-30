@@ -134,3 +134,11 @@
 - 2026-11-30 12:4x：公開完了（本人がスマホで開けたことを確認）。アカウント sorrel-garage、リポジトリ usedcar-check（Public）、GitHub Pages（main / root）。https://sorrel-garage.github.io/usedcar-check/ 。登録時に一度「Too many requests」で止まり、約15分後にモバイル回線で再登録して通った
 - 2026-11-30 13:2x：Googleアナリティクス（アカウント／プロパティ「中古車チェックリスト」、日本時間・日本円、ウェブストリーム）を作成。Googleタグ GTM-5VR8XQ8Q を public/index.html の head に入れ、フッターにGA利用の告知（規約7条）を追加。本人がGitHubに置き直す必要あり
 - 2026-11-30 13:4x：計測コードを、GTMコンテナ（GTM-5VR8XQ8Q）ではなく、GA4の測定ID（G-EC6JMJ5W88）を直接使う標準のgtag.jsの形に変更（GTM側にGA4タグの設定がないと数えられないおそれがあるため）。Driveのindex.htmlも差し替え
+
+## 保留：ClaudeがGitHub（sorrel-garage）に直接ファイルを置く方法（2026-11-30）
+- 本人はやりたい（アプリを直すたびの置き直しを楽にするため）
+- ClaudeのGitHubアプリを入れる画面が「Install & Authorize」で、終わると claude.ai の接続先に戻る作りだった
+- 心配：Claudeにつながっている GitHub アカウントが、作業用（vjyswysdfj-svg）から sorrel-garage に入れ替わり、作業用リポジトリへの保存や毎朝の予定が止まるおそれ（推測、確信度：中）
+- 作業用リポジトリの中身は GitHub 上に残るので消えない。止まるおそれがあるのは「Claudeの保存・読み込み」
+- 本人はCancel予定。12/2にパソコンで安全な方法を調べる（案：作業用アカウントを usedcar-check の共同作業者に加える）
+- それまでの置き直しは本人がスマホで行う（upload/main → Commit changes）
