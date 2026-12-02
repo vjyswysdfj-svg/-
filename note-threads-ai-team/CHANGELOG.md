@@ -103,3 +103,4 @@
 | 2026-11-30 | drafts/app_usedcar/ | 中古車チェックリストをGitHub Pagesで公開（スマホで作業、予定の12/1より1日早い）。https://sorrel-garage.github.io/usedcar-check/ 。アクセス解析は12/2にパソコンで入れる | 本人 | ― |
 | 2026-11-30 | drafts/ | No.14「無料のAI講座で聞いた「ナレッジ」、もう自分で作っていた」を公開（図1、アプリのリンクつき）。URL https://note.com/honest_sorrel248/n/n4feec1450e51 、作業時間 約20分、マガジン追加済み | 本人 | ― |
 | 2026-12-01 | drafts/ | No.12「noteを始めて最初の2週間、数字を正直に置いておきます」を公開（図1、本人の言葉3つ入り、見出し画像はふわ作成）。URL https://note.com/honest_sorrel248/n/n811ea41bfca8 、作業時間 約20分、マガジン追加済み | 本人 | ― |
+| 2026-12-02 | ― | ノートパソコン（NEC LAVIE N14、Windows 11）を使い始めた。彼女のアカウントは残し、本人用のMicrosoftアカウント（Gmail）を追加。Windows Update（25H2ほか）を実施 | 本人 | ― |
