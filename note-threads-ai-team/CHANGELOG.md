@@ -105,3 +105,4 @@
 | 2026-12-01 | drafts/ | No.12「noteを始めて最初の2週間、数字を正直に置いておきます」を公開（図1、本人の言葉3つ入り、見出し画像はふわ作成）。URL https://note.com/honest_sorrel248/n/n811ea41bfca8 、作業時間 約20分、マガジン追加済み | 本人 | ― |
 | 2026-12-02 | ― | ノートパソコン（NEC LAVIE N14、Windows 11）を使い始めた。彼女のアカウントは残し、本人用のMicrosoftアカウント（Gmail）を追加。Windows Update（25H2ほか）を実施 | 本人 | ― |
 | 2026-12-02 | ― | パソコンでclaude.aiを開くとき、検索の広告から偽サイト2つ（chatmodel.ai、chat.aichatapp.ai）に入った。chatmodelにAppleでログインしてしまったが、カード番号などは入力なし。iPhoneの『Appleでサインイン』からChatmodelの使用を停止。Googleのアーカイブ（Chrome、16:29）はEdgeの初回設定のものと推測。2段階認証は未設定→設定予定。Appleでサインインの一覧にGitHubあり（作業用アカウントはApple登録の可能性） | 本人 | ― |
+| 2026-12-03 | drafts/ | 車×AIの1本目「整備士のときに見ていたことを、AIと中古車チェックリストにした」を公開（アプリのリンク、画像4枚、前回リンクNo.12）。URL https://note.com/honest_sorrel248/n/n3d8c07ff9083 、作業時間 約20分（初めてのパソコンでの投稿）、マガジン追加済み | 本人 | ― |
