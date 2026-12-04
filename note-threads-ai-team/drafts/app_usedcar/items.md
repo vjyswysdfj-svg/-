@@ -153,3 +153,4 @@
 - 2026-12-02 19:43ごろ：Google Search Consoleにプロパティ（URLプレフィックス https://sorrel-garage.github.io/usedcar-check/）を追加。所有権はGoogleアナリティクスで自動確認（gtag.jsを消すと確認が外れるので残すこと）。URL検査で『登録されていません』→インデックス登録をリクエスト済み。毎週月曜に site:sorrel-garage.github.io で確認
 - 2026-12-04 10:09（本人スクショ、GA4ホーム・過去7日間＝11/27〜12/3。今日12/4は含まない）：イベント数23（12/2は18）、表示回数7（12/2は6）、過去30分のユーザー0。アクティブユーザー4（12/2は3。本人の確認分を含む）。グラフは11/30に約3、12/3に約1.5
 - 2026-12-04 21:4x 作業用GitHubアカウントのログインを試した（PC・InPrivate）：「Continue with Apple」→Appleの画面は「GitHubの使用を続けますか」（以前Appleで使った）→デバイス検証→メールのコードは v****@privaterelay.appleid.com（Appleの非公開メール）宛て＝vjyswysdfj-svg の可能性が高い。iPhoneのGitHubアプリの画面にも vjyswysdfj-svg（ログアウト中）が出た。メールの転送先が分からず、コードを入れる前に「unexpected error」でログイン画面に戻った。続きは後日：設定→自分の名前→iCloud→メールを非公開→転送先を確かめてから再挑戦
+- 2026-12-04 21:57：作業用GitHubアカウント vjyswysdfj-svg にPC（InPrivate）でログイン成功。方法＝Continue with Apple→Appleで続ける→デバイス検証はメールのコード（Appleの非公開メール経由）
