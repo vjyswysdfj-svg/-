@@ -67,3 +67,4 @@
 - 先に確かめること：①PCでClaude Code（12/3に「組織の設定でClaude Codeのサブスク利用が止められている」の表示あり）②ふわの投稿と二重にならないよう、どちらが投稿するか決める ③トークンはチャットに貼らない ④Part 0〜3（キットの入手・準備）の画面はClaudeが細部を覚えていないので、進めるときにもう一度見せてもらう
 - 2026-12-05：Part 0〜3も確認。Windowsの手順：①Git for Windows（git-scm.com/downloads/win）②PowerShellで公式のインストール（claude.ai/install.ps1）③claude --version④claudeでログイン（ここが関門：12/3の「組織設定でサブスクのClaude Code利用停止」の表示）⑤キットはホームフォルダ（C:\Users\名前）に置く（デスクトップやダウンロードは不可）⑥許可の画面は必ず「1. Yes」（2は確認なしになるので押さない）⑦input の4フォルダ（自分の投稿／体験メモ／商品／参考投稿）。本人は12/5の仕事のあとに手順1から始める
 - 2026-12-06 20:0x：Threadsの仕組み手順1。Git for Windows 2.56.1.2（x64、git-scm.comの公式）を最初の設定のまま入れている（入れた場所：ユーザーのAppData\Local\Programs\Git）
+- 2026-12-07 23:41：手順2 Claude Codeのインストール完了（Version 2.1.337、ユーザーフォルダの .local\bin\claude.exe）。注意が1つ：その場所がPATH（命令を探す場所の一覧）に入っていない→次回、環境変数のユーザーPATHに追加してからターミナルを開き直し、claude --version、claudeでログイン
