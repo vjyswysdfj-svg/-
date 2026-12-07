@@ -69,3 +69,4 @@
 - 2026-12-06 20:0x：Threadsの仕組み手順1。Git for Windows 2.56.1.2（x64、git-scm.comの公式）を最初の設定のまま入れている（入れた場所：ユーザーのAppData\Local\Programs\Git）
 - 2026-12-07 23:41：手順2 Claude Codeのインストール完了（Version 2.1.337、ユーザーフォルダの .local\bin\claude.exe）。注意が1つ：その場所がPATH（命令を探す場所の一覧）に入っていない→次回、環境変数のユーザーPATHに追加してからターミナルを開き直し、claude --version、claudeでログイン
 - 2026-12-07 23:4x：PATHに .local\bin を追加（ユーザーだけ、PowerShellの1行で）→ターミナルを開き直して claude --version で「2.1.337 (Claude Code)」を確認。手順3（ログイン）は次回
+- 2026-12-07 23:4x：手順3 claude でログイン成功（文字の色＝Auto、ログイン方法＝1. Claudeのサブスク、ブラウザでAppleログイン→承認）。12/3の「組織設定で利用停止」の表示は出なかった。「Press Enter to continue」の先（最初の確認の画面）は次回。次回：キットをホームフォルダに置く→Part 2〜
