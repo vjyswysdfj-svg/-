@@ -81,3 +81,4 @@
 - 注意: スクリプトはbashで動く → Windowsは Git for Windows が必要（docs/01）
 - チェック後、Claude側の展開コピーは削除済み
 - 12/8 21:40 キットのinput用ファイル3つ（自分の投稿・体験メモ・商品）を作成 → drafts/notes/kit_input/、Drive「キットinput用」（id 1InnZ0Ks29C7zcq1eKKlK72h-CsHMJrmJ）。参考投稿は本人がスマホで3本集める
+- 12/8 21:43 フォルダ信頼（Yes）、自動まとめ400k適用、input 3ファイル配置完了（本人の画面で確認）。auto modeが標準 → 投稿手順の前に確認ありのモードへ切り替える
