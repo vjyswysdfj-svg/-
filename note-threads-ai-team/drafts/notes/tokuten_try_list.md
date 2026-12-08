@@ -80,3 +80,4 @@
 - 投稿・自動投稿の登録は毎回「実行していいですか」が出る → 中身を見てから「1. Yes」
 - 注意: スクリプトはbashで動く → Windowsは Git for Windows が必要（docs/01）
 - チェック後、Claude側の展開コピーは削除済み
+- 12/8 21:40 キットのinput用ファイル3つ（自分の投稿・体験メモ・商品）を作成 → drafts/notes/kit_input/、Drive「キットinput用」（id 1InnZ0Ks29C7zcq1eKKlK72h-CsHMJrmJ）。参考投稿は本人がスマホで3本集める
