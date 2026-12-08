@@ -72,3 +72,11 @@
 - 2026-12-07 23:4x：手順3 claude でログイン成功（文字の色＝Auto、ログイン方法＝1. Claudeのサブスク、ブラウザでAppleログイン→承認）。12/3の「組織設定で利用停止」の表示は出なかった。「Press Enter to continue」の先（最初の確認の画面）は次回。次回：キットをホームフォルダに置く→Part 2〜
 - 2026-12-08 21:15：claude を起動→文字の色（Auto）→注意書き（Enter）→ホームフォルダ全体の信頼は「No, exit」（触らせるのはキットのフォルダだけにするため）。最初の設定は完了。次：キットをNotionから落としてホームフォルダの中に置き、そのフォルダで claude を起動して信頼する
 - 2026-12-08 21:28：キット（threads-auto-kit.zip 4.12MiB、NotionのページからInPrivateでダウンロード）をホームフォルダの threads-auto-kit に展開（二重フォルダを直した）。中身：.claude, account, config, docs, drafts, failed, input, knowledge, logs, posted, queue, research, scripts, CLAUDE.md ほか。次：信頼する前に中身（.claude の設定、CLAUDE.md、scripts）をClaudeが確認
+
+### 12/8 キットの安全チェック（Claude、Driveのzipで確認・実行はしていない）
+- 結果: 危ない設定なし → フォルダを信頼してOK
+- 通信先は Threads公式（graph.threads.net）だけ。トークンはClaudeが読めない設定（.env読み取り禁止）
+- フック（自動で動く仕組み）なし。削除・curl直打ちは禁止設定
+- 投稿・自動投稿の登録は毎回「実行していいですか」が出る → 中身を見てから「1. Yes」
+- 注意: スクリプトはbashで動く → Windowsは Git for Windows が必要（docs/01）
+- チェック後、Claude側の展開コピーは削除済み
