@@ -13,3 +13,4 @@ noteを始めて2日目のことです。
 プロフィールのリンクから読めます。
 ## 画像：12/4のハートの見出し画像
 ## ルール確認：NG表現なし。数字は記事に書いた記録だけ。推測は「かもしれません」
+URL: https://www.threads.com/@honest_sorrel248/post/DgteENhiaCt
