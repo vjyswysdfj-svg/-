@@ -12,7 +12,7 @@ noteを始めて4週間、有料記事の売上はまだ0円です。
 
 ## 誘導返信（自分の投稿への返信）
 募集の記事はこちらです。
-【募集記事のURL】
+https://note.com/honest_sorrel248/n/n799541e75b08
 
 ## 画像
 黄色の画像（images/kounyu_header_A_v2_fuwa.png、12/7 本人決定）。記事の見出し画像は手紙（kounyu_header_B_v2.png）
