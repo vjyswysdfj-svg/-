@@ -15,4 +15,4 @@ noteを始めて4週間、有料記事の売上はまだ0円です。
 【募集記事のURL】
 
 ## 画像
-募集記事の見出し画像（未定）
+黄色の画像（images/kounyu_header_A_v2_fuwa.png、12/7 本人決定）。記事の見出し画像は手紙（kounyu_header_B_v2.png）
