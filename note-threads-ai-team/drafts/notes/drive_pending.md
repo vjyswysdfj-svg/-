@@ -28,3 +28,4 @@
 - 2026-12-04：No.15の公開版をスマホ用フォルダに保存
 - 2026-12-06：No.16の公開版をスマホ用フォルダに保存
 - 2026-12-08：AIエージェントの記事の公開版をスマホ用フォルダに保存
+- 2026-12-12 08:46 JST：12/8の記事（ID 1AXqqdGE3TXtmgOyZO_NcSMVSrP0Udf32IQIzInVhuoQ）、車を売るときの記事（ID 1UcanEmVKN1GAnsdxQj0lEL6MlkxiiJFAHqHZ97KyUD4、中身を読み出して確認。最後のリンク部分は下書きのまま：公開版はアプリのリンクと12/8のURL入り）、募集記事（ID 13uyRUF1HiJFnuGhaxEpy6yYF7Nt06G1l74YfIDgebD8）をスマホ用フォルダに保存
