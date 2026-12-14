@@ -16,3 +16,4 @@ https://note.com/honest_sorrel248/n/nf7de673e1c0f
 
 ## 画像
 ハルシネーションの記事の見出し画像（drafts/images/hallucination_header_fuwa.png）
+投稿済み：https://www.threads.com/@honest_sorrel248/post/Dg6hirOCdI0 （12/14昼、ふわ。文面どおり・見出し画像）
