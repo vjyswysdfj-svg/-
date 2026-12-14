@@ -30,3 +30,4 @@
 - 2026-12-08：AIエージェントの記事の公開版をスマホ用フォルダに保存
 - 2026-12-12 08:46 JST：12/8の記事（ID 1AXqqdGE3TXtmgOyZO_NcSMVSrP0Udf32IQIzInVhuoQ）、車を売るときの記事（ID 1UcanEmVKN1GAnsdxQj0lEL6MlkxiiJFAHqHZ97KyUD4、中身を読み出して確認。最後のリンク部分は下書きのまま：公開版はアプリのリンクと12/8のURL入り）、募集記事（ID 13uyRUF1HiJFnuGhaxEpy6yYF7Nt06G1l74YfIDgebD8）をスマホ用フォルダに保存
 - 2026-12-13 11:48 JST：「記事を出さなかった2日間、noteの数字が初めて減った」の公開版を保存（ID 1guq6u4wTZjpWULvA5B2pheU-JvIOKxxyB9w2UueMn7c）。公開は朝（11時台より前、本人スマホ）
+- 2026-12-15 08:45 JST：「AIが起こす「ハルシネーション」とは？ 自分の目で見た話」の公開版を保存（ID 1L-64Wl2JU1CF-BTY9VF9N9r2cL40O59ROZ-d4EEsMfM）
