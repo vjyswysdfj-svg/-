@@ -32,3 +32,4 @@
 - 2026-12-13 11:48 JST：「記事を出さなかった2日間、noteの数字が初めて減った」の公開版を保存（ID 1guq6u4wTZjpWULvA5B2pheU-JvIOKxxyB9w2UueMn7c）。公開は朝（11時台より前、本人スマホ）
 - 2026-12-15 08:45 JST：「AIが起こす「ハルシネーション」とは？ 自分の目で見た話」の公開版を保存（ID 1L-64Wl2JU1CF-BTY9VF9N9r2cL40O59ROZ-d4EEsMfM）
 - 2026-12-16 08:45 JST：「Threadsのフォロワーが1日で22人増えた…」の公開版を保存（ID 1GC4kdw36OvWG7sQ4Km8gi_kXbqYl2z3KSUEP1a_vkPY）
+- 2026-12-18 08:45 JST：「中古車チェックリストのアプリ、28日間で使った人は6人だった」の公開版（訂正後）を保存（ID 1LYLtvZj5eezyDjWzsqekWqdF1eNMlsubONCo88vBlmo）
