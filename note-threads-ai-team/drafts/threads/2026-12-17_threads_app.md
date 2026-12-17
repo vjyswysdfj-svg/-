@@ -19,3 +19,4 @@ https://sorrel-garage.github.io/usedcar-check/
 
 ## 画像
 アプリの記事の見出し画像（drafts/images/app_users_header_fuwa.png）
+投稿済み：https://www.threads.com/@honest_sorrel248/post/DhC5bU7jt6n （12/17夜、ふわ。文面どおり・見出し画像）
