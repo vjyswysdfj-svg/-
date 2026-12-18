@@ -88,3 +88,4 @@
 - 2026-12-18 夜 本人：投稿キットを再開。今回はトークンを取って接続するところまで（Part 4）。自動投稿はまだ始めない（ふわとの役割分担が未決定）。手順書 docs/04 はDriveのzipで再確認し、展開したコピーは削除済み
 - 2026-12-18 22:1x：Part 4 手順1の「1. 登録」完了。Facebookアカウントを新しく作成（本人はFacebookを持っていなかった）→ Meta for Developersアカウント作成（本人確認・連絡用メール確認済み・役割は「その他」）。次：2. アプリを作る（ユースケース「Threads APIにアクセス」）
 - 2026-12-18 22:1x：Part 4 手順1の「2. アプリを作る」完了。アプリ名 jitsuroku-post、ユースケース「Threads APIにアクセス」、ビジネスポートフォリオはリンクしない。次：3. 権限を4つ選ぶ（threads_basic / content_publish / manage_replies / manage_insights）
+- 2026-12-18 22:21：Part 4 手順1の「3. 権限」完了。threads_basic / content_publish / manage_insights / manage_replies の4つが「テスト準備完了」（本人の画面で確認）。ほかの権限は追加していない。次：4. テスターに追加してThreadsアプリで承認
