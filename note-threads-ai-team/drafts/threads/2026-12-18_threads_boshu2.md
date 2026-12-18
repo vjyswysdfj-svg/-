@@ -14,3 +14,6 @@ https://note.com/honest_sorrel248/n/n6ed90e73f232
 
 ## 画像
 見出し画像（drafts/images/boshu_first_header_fuwa.png）
+
+## 状況
+- 12/18 夜：ふわに送信済み。投稿URLは未受領（届いたらここと metrics_log に記録）
