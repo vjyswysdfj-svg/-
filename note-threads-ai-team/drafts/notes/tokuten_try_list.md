@@ -90,3 +90,4 @@
 - 2026-12-18 22:1x：Part 4 手順1の「2. アプリを作る」完了。アプリ名 jitsuroku-post、ユースケース「Threads APIにアクセス」、ビジネスポートフォリオはリンクしない。次：3. 権限を4つ選ぶ（threads_basic / content_publish / manage_replies / manage_insights）
 - 2026-12-18 22:21：Part 4 手順1の「3. 権限」完了。threads_basic / content_publish / manage_insights / manage_replies の4つが「テスト準備完了」（本人の画面で確認）。ほかの権限は追加していない。次：4. テスターに追加してThreadsアプリで承認
 - 2026-12-18 22:28：Part 4 手順1の「4. テスター」完了。honest_sorrel248 を Threadsテスターに追加 → スマホのThreads（設定→その他の設定→アプリとウェブサイト→招待）で同意、「招待が承認されました」。次：5. トークン生成 → キットで「セットアップして」→ config/.env に貼る（チャットに貼らない）
+- 2026-12-18 22:55：「5. トークン」完了。Metaのユーザートークン生成ツールで発行 → メモ帳で config/.env に貼り付け（1回目は場所ずれ→直して保存）→ キットが「Threadsとつながりました（@honest_sorrel248）」。発行日は 2026-12-18（今日）と回答。トークンは写真・チャットに出していない。自動投稿の登録はまだしない
