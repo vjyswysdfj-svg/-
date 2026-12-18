@@ -89,3 +89,4 @@
 - 2026-12-18 22:1x：Part 4 手順1の「1. 登録」完了。Facebookアカウントを新しく作成（本人はFacebookを持っていなかった）→ Meta for Developersアカウント作成（本人確認・連絡用メール確認済み・役割は「その他」）。次：2. アプリを作る（ユースケース「Threads APIにアクセス」）
 - 2026-12-18 22:1x：Part 4 手順1の「2. アプリを作る」完了。アプリ名 jitsuroku-post、ユースケース「Threads APIにアクセス」、ビジネスポートフォリオはリンクしない。次：3. 権限を4つ選ぶ（threads_basic / content_publish / manage_replies / manage_insights）
 - 2026-12-18 22:21：Part 4 手順1の「3. 権限」完了。threads_basic / content_publish / manage_insights / manage_replies の4つが「テスト準備完了」（本人の画面で確認）。ほかの権限は追加していない。次：4. テスターに追加してThreadsアプリで承認
+- 2026-12-18 22:28：Part 4 手順1の「4. テスター」完了。honest_sorrel248 を Threadsテスターに追加 → スマホのThreads（設定→その他の設定→アプリとウェブサイト→招待）で同意、「招待が承認されました」。次：5. トークン生成 → キットで「セットアップして」→ config/.env に貼る（チャットに貼らない）
