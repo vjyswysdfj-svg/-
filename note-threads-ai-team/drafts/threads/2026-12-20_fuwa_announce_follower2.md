@@ -19,4 +19,4 @@ https://note.com/honest_sorrel248/n/nf1d08b1afd2d
 
 ## メモ
 - リンクの置き方は、これまでと同じ「自分への返信」。置き方を変えて比べるのは、12/21の記事のあとに本人が決める
-- 状態：2026-12-20 夜にふわへ送信済み（投稿の確認はまだ）
+- 状態：ふわが投稿（https://www.threads.com/@honest_sorrel248/post/DhKtQeaiXEs）。本人画面での確認待ち
