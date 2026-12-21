@@ -21,4 +21,4 @@ https://note.com/honest_sorrel248/n/n1447b2c90fe0
 
 ## メモ
 - 数字は記事本文（12/19に本人画面で確認した数）と同じ
-- 状態：依頼前
+- 状態：ふわが投稿したと報告（12/21夜）https://www.threads.com/@honest_sorrel248/post/DhNbnntjBSE 。本人画面での確認待ち
