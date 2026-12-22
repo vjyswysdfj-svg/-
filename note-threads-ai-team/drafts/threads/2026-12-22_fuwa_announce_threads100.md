@@ -20,4 +20,4 @@ drafts/images/threads100_header_fuwa.png（12/22の記事の見出し画像）
 
 ## メモ
 - 数字は記事本文と同じ（本人画面の記録）
-- 状態：ふわに依頼済み（12/22夜）。投稿の報告待ち
+- 状態：ふわが投稿したと報告（12/22夜）https://www.threads.com/@honest_sorrel248/post/DhQPNfRj8kG 。本人画面での確認待ち
