@@ -36,3 +36,4 @@
 - 2026-12-19 08:46 JST：「「あなたの有料記事を買わせてください」に、初めて応募が来た」の下書き最新版をスマホ用フォルダに保存（ID 1VfnP4UAEj3Yekiw6yBFkJQA7AR_BREJ4Xqd_Xm1MCZc、中身を読み出して確認）。公開版と同じかは未確認（本人がnoteで直した所があれば差あり）
 - 2026-12-21 08:46 JST：続編（Threadsのフォロワーがどこから来たのか、ID 1izN3hnhWyCZMyo23oGHaSZWH5RKWOQYOs347IMFvols）と有料記事の最終版（AIのハルシネーションに気づく、ID 1xO7o382XkZKKqBn8JGpKs_G-HudIg7SiDzylN82eaqg）をスマホ用フォルダに保存（中身を読み出して確認済み）
 - 2026-12-22 08:46 JST：「Threadsのフォロワーは93人に増えた。では…何回？」の下書き最新版を保存（ID 1u6PHJi531MStxP3aldyn16COZyyO7sYJy60EpdDP5Kg、中身を読み出して確認）。公開版と同じかは未確認（本人がnoteで直した所があれば差あり）
+- 2026-12-23 08:46 JST：「Threadsのフォロワーが100人を超えた。30人から約1週間で」の下書き最新版を保存（ID 1nNh0V2KJjVXVqQUO7t8PX1fa0wJC6pJzkQfXCjQlrVU、中身を読み出して確認）。公開版と同じかは未確認
