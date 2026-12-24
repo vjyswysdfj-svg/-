@@ -20,4 +20,4 @@ https://note.com/honest_sorrel248/n/n1dc49b74de32
 drafts/images/first_100yen_header_fuwa.png
 
 ## メモ
-- 状態：ふわが投稿したと報告（12/24夜）https://www.threads.com/@honest_sorrel248/post/DhVbVO0jpvV 。本人画面での確認待ち
+- 状態：ふわが投稿したと報告（12/24夜）https://www.threads.com/@honest_sorrel248/post/DhVbVO0jpvV 。本人画面で確認（12/24 23:35、本文の2行目以降・画像・返信のリンク。1行目の先頭は画面外）
