@@ -38,3 +38,4 @@
 - 2026-12-22 08:46 JST：「Threadsのフォロワーは93人に増えた。では…何回？」の下書き最新版を保存（ID 1u6PHJi531MStxP3aldyn16COZyyO7sYJy60EpdDP5Kg、中身を読み出して確認）。公開版と同じかは未確認（本人がnoteで直した所があれば差あり）
 - 2026-12-23 08:46 JST：「Threadsのフォロワーが100人を超えた。30人から約1週間で」の下書き最新版を保存（ID 1nNh0V2KJjVXVqQUO7t8PX1fa0wJC6pJzkQfXCjQlrVU、中身を読み出して確認）。公開版と同じかは未確認
 - 2026-12-25 08:46 JST：「はじめての100円の有料記事を出すまで…」の下書き最新版を保存（ID 1TCJ52v5uIlM-DCwQteCjCMS-GZUtGvqFju3vuYWj_Zo、中身を読み出して確認）。公開版と同じかは未確認
+- 2026-12-26 08:46 JST：「自分の分身キャラをAIに作ってもらったら…」の下書き最新版を保存（ID 1tbmOfvsPKQnQ0dTdONKDuiQNKM4tyO-3XP1pgQ1t7h0、中身を読み出して確認）。公開されたかは本人から未報告
