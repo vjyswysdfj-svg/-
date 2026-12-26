@@ -18,4 +18,4 @@ https://note.com/honest_sorrel248/n/nca54908005fd
 
 ## メモ
 - 画像：キャラクターの記事の見出し画像
-- 状態：依頼前
+- 状態：ふわが投稿したと報告（12/26）https://www.threads.com/@honest_sorrel248/post/DhaiiAtic0h 。本人画面での確認待ち
