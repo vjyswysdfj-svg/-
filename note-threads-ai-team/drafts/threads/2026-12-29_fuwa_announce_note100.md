@@ -19,4 +19,4 @@ https://note.com/honest_sorrel248/n/n074d3f69e2cd
 
 ## メモ
 - 画像：drafts/images/note_follower100_header_fuwa.png
-- 状態：依頼前
+- 状態：ふわが投稿したと報告（12/29）https://www.threads.com/@honest_sorrel248/post/DhhDOx2Dv5v 。本人画面での確認待ち
