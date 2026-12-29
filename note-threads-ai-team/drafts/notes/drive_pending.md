@@ -40,3 +40,4 @@
 - 2026-12-25 08:46 JST：「はじめての100円の有料記事を出すまで…」の下書き最新版を保存（ID 1TCJ52v5uIlM-DCwQteCjCMS-GZUtGvqFju3vuYWj_Zo、中身を読み出して確認）。公開版と同じかは未確認
 - 2026-12-26 08:46 JST：「自分の分身キャラをAIに作ってもらったら…」の下書き最新版を保存（ID 1tbmOfvsPKQnQ0dTdONKDuiQNKM4tyO-3XP1pgQ1t7h0、中身を読み出して確認）。公開されたかは本人から未報告
 - 2026-12-28 08:46 JST：「noteのフォロワーも100人を超えた。Threadsに続いて」の下書き最新版を保存（ID 1cX5m58oW6tvb-z16xCbyagEZBeb6buOX2X6sZQ9d0Y8、中身を読み出して確認）。公開されたかは本人から未報告
+- 2026-12-30 08:46 JST：「noteのフォロワーも100人を超えた」の公開時の版（購入の1行を直した版）を保存（ID 19SJBDIAxzXnzlUvPnFfr2YlG5FGeqTdMn7DcRjDUiQ4、中身を読み出して確認）
